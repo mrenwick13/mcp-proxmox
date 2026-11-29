@@ -1,6 +1,6 @@
 {
   "name": "mcp-proxmox-server",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "MCP server for Proxmox virtualization management",
   "main": "index.js",
   "type": "module",
@@ -10,7 +10,7 @@
     "test": "node --test test/*.test.js"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "1.29.0",
+    "@modelcontextprotocol/sdk": "1.32.2",
     "node-fetch": "^3.3.2"
   },
   "keywords": [
